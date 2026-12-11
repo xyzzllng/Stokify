@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="molten_lava">#FF780000</color>
+    <color name="brick_red">#FFC1121F</color>
+    <color name="papaya_whip">#FFFDF0D5</color>
+    <color name="deep_space_blue">#FF003049</color>
+    <color name="steel_blue">#FF669BBC</color>
+    <color name="plum">#F7AEF8</color>
+    <color name="bright_lavender">#B388EB</color>
+    <color name="antique_white">#FFEEDD</color>
+    <color name="wisteria_blue">#8093F1</color>
+    <color name="sky_blue_light">#72DDF7</color>
+    <color name="background_main">#FFEEDD</color>
+    <color name="primary">#B388EB</color>
+    <color name="text_primary">#302744</color>
+    <color name="text_secondary">#877A91</color>
+    <color name="danger">#C13D59</color>
+
+</resources>

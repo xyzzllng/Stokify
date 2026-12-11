@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Background logo -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#D76BAF"
+                android:endColor="#B388EB"
+                android:angle="45"/>
+            <corners android:radius="18dp"/>
+        </shape>
+    </item>
+
+    <!-- Logo kubus -->
+    <item
+        android:drawable="@drawable/ic_cube"
+        android:width="52dp"
+        android:height="52dp"
+        android:gravity="center"/>
+
+</layer-list>
